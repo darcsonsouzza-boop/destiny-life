@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="./assets/img/favicon.png" />
+    <script src="https://unpkg.com/lucide@1.88.0"></script>
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Destiny Life | Creating Your Destiny</title>
+  </head>
+
+  <body>
+    <!-- TELA 00 — SPLASH SCREEN -->
+
+    <section id="telaSplash" class="ativa">
+      <img id="logoDestiny" src="assets/img/logo-neon.gif" alt="Destiny Life" />
+    </section>
+
+    <!-- TELA 01 — FORMULÁRIO -->
+
+    <section id="telaFormulario">
+      <div class="containerFormulario">
+        <h1>
+          <img
+            src="assets/img/DestinyLife-frase-uma-linha1.webp"
+            alt="Destiny Life"
+          />
+        </h1>
+
+        <h2>IDADE PARA CASAR</h2>
+
+        <div class="campoIcone">
+          <i data-lucide="calendar-heart" aria-hidden="true"></i>
+
+          <input
+            type="number"
+            id="idade"
+            min="1"
+            required
+            placeholder="Idade"
+            aria-label="Escolha uma idade"
+          />
+        </div>
+
+        <h2>Pretendentes</h2>
+
+        <div class="campoIcone">
+          <i data-lucide="heart" aria-hidden="true"></i>
+          <input
+            type="text"
+            id="pretendente1"
+            placeholder="Pretendente 1"
+            aria-label="Primeiro pretendente"
+          />
+        </div>
+
+        <div class="campoIcone">
+          <i data-lucide="heart" aria-hidden="true"></i>
+          <input
+            type="text"
+            id="pretendente2"
+            placeholder="Pretendente 2"
+            aria-label="segundo pretendente"
+          />
+        </div>
+
+        <div class="campoIcone">
+          <i data-lucide="heart" aria-hidden="true"></i>
+          <input
+            type="text"
+            id="pretendente3"
+            placeholder="Pretendente 3"
+            aria-label="terceiro pretendente"
+          />
+        </div>
+
+        <h2>Cidades</h2>
+        <div class="campoIcone">
+          <i data-lucide="map-pinned" aria-hidden="true"></i>
+          <input
+            type="text"
+            id="cidade1"
+            placeholder="Cidade 1"
+            aria-label="Primeira cidade"
+          />
+        </div>
+
+        <div class="campoIcone">
+          <i data-lucide="map-pinned" aria-hidden="true"></i>
+          <input
+            type="text"
+            id="cidade2"
+            placeholder="Cidade 2"
+            aria-label="segunda cidade"
+          />
+        </div>
+
+        <div class="campoIcone">
+          <i data-lucide="map-pinned" aria-hidden="true"></i>
+          <input
+            type="text"
+            id="cidade3"
+            placeholder="Cidade 3"
+            aria-label="terceira cidade"
+          />
+        </div>
+
+        <button id="btnDestino" type="button">DESCOBRIR DESTINO</button>
+
+        <p id="mensagemErro"></p>
+      </div>
+    </section>
+
+    <!-- TELA 02 — PREPARANDO O DESTINO -->
+
+    <section id="telaConsultando">
+      <p id="textoNarrativa" class="narrativa">Preparando destino...</p>
+    </section>
+
+    <!-- TELA 03 — RODA DO DESTINO -->
+
+    <section id="telaAnimacao">
+      <div id="universoDestino">
+        <h1 class="tituloRoda">RODA DO DESTINO</h1>
+
+        <!-- STATUS NO TOPO -->
+        <div id="grupoStatus">
+          <div class="status" id="status1">Pobre</div>
+          <div class="status" id="status2">Rico</div>
+          <div class="status" id="status3">Milionário</div>
+        </div>
+
+        <!-- ÁREA CENTRAL: PRETENDENTES, IDADE E CIDADES -->
+        <div id="areaCentral">
+          <div id="grupoPretendentes">
+            <div class="pretendente" id="palcoPretendente1"></div>
+            <div class="pretendente" id="palcoPretendente2"></div>
+            <div class="pretendente" id="palcoPretendente3"></div>
+          </div>
+
+          <div id="nucleoDestino">
+            <span id="idadeDestino"></span>
+          </div>
+
+          <div id="grupoCidades">
+            <div class="cidade" id="palcoCidade1"></div>
+            <div class="cidade" id="palcoCidade2"></div>
+            <div class="cidade" id="palcoCidade3"></div>
+          </div>
+        </div>
+
+        <!-- FILHOS MISTERIOSOS -->
+        <div id="grupoFilhos">
+          <div class="filho" id="filho1">?</div>
+          <div class="filho" id="filho2">?</div>
+          <div class="filho" id="filho3">?</div>
+        </div>
+
+        <!-- PAINEL INFERIOR DA RODA DO DESTINO -->
+        <div id="controlesDestino">
+          <!-- CONTADOR À ESQUERDA -->
+          <div id="painelRodadas">
+            <span>RODADAS DE ELIMINAÇÃO</span>
+            <strong id="contadorRodadas">0 / 8</strong>
+          </div>
+
+          <!-- START NO CENTRO -->
+          <button id="btnStartDestino" type="button">START</button>
+
+          <!-- ROLETA À DIREITA -->
+          <div id="painelRoleta">
+            <div id="roletaDestino">
+              <div class="anelRoleta"></div>
+              <div class="centroRoleta">✦</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TELA 04 — O ÚLTIMO CAPÍTULO -->
+
+    <section id="telaResultado">
+      <div id="livroDestino">
+        <h1>✧ Último Capítulo ✧</h1>
+
+        <p class="subtituloResultado">Uma história escrita pelo destino</p>
+
+        <div id="paginaDestino">
+          <p id="fraseFinal"></p>
+        </div>
+
+        <button id="btnJogarNovamente" type="button">JOGAR NOVAMENTE</button>
+      </div>
+    </section>
+
+    <!-- Dados -->
+    <script src="./js/data.js"></script>
+
+    <!-- Motor Lógico -->
+    <script src="./js/game.js"></script>
+
+    <!-- controlador Interface -->
+    <script src="./js/app.js"></script>
+
+    <!-- INICIALIZAÇÃO DOS ÍCONES LUCIDE -->
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>

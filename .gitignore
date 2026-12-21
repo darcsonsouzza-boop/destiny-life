@@ -1,0 +1,9 @@
+# Destiny Life - Recursos sonoros externos
+/assets/audio/*
+
+# Preservar as instrucoes de instalacao
+!/assets/audio/README.md
+
+# Arquivos temporarios do sistema
+.DS_Store
+Thumbs.db
