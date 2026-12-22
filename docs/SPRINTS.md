@@ -548,7 +548,47 @@ Avaliar a estabilidade, o desempenho e a compatibilidade do jogo antes da public
 - Responsividade.
 - Utilização do DevTools.
 - Preparação de releases.
+## Etapa final — Publicação e homologação em produção
 
+### Objetivo
+
+Disponibilizar publicamente a primeira versão do Destiny Life,
+preservando a qualidade, a integridade e as condições de
+licenciamento dos recursos utilizados.
+
+### Entregas realizadas
+
+- Preservação do repositório original e do histórico de desenvolvimento.
+- Criação de uma distribuição pública independente.
+- Exclusão das trilhas musicais do repositório público.
+- Configuração do .gitignore.
+- Auditoria técnica dos arquivos e do histórico Git.
+- Criação do repositório público no GitHub.
+- Primeiro commit e sincronização com o repositório remoto.
+- Deploy da aplicação no GitHub Pages.
+- Homologação em ambiente de produção.
+- Testes em dispositivo móvel real — Samsung Galaxy A55.
+- Atualização da documentação técnica.
+
+### Resultados
+
+- Deploy concluído com sucesso.
+- 10/10 critérios de homologação mobile aprovados.
+- Nenhuma falha funcional identificada nos testes finais.
+- Aplicação disponível publicamente.
+
+### Aprendizados
+
+- Gerenciamento de repositórios independentes.
+- Licenciamento de recursos de terceiros.
+- Distribuição de software.
+- Deploy de aplicações web estáticas.
+- Homologação em ambiente de produção.
+- Diagnóstico de interferências externas no navegador.
+
+### Endereço oficial
+
+https://darcsonsouzza-boop.github.io/destiny-life/
 ---
  **DESTINY LIFE**
 

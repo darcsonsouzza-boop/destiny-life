@@ -6,7 +6,7 @@ O projeto adota o versionamento semântico (Semantic Versioning) e uma estrutura
 
 ---
 
-## [1.0.0] — Aguardando publicação
+## [1.0.0] — 2026-12-21
 
 Primeira versão oficial do Destiny Life, consolidando o desenvolvimento do motor lógico, a experiência audiovisual, a identidade visual Cyberpunk e os processos de garantia de qualidade.
 
@@ -78,12 +78,32 @@ Primeira versão oficial do Destiny Life, consolidando o desenvolvimento do moto
 - Testes de responsividade aprovados.
 - Compatibilidade avaliada nos navegadores Google Chrome e Microsoft Edge.
 
+### Publicação e distribuição
+
+- Criação de um repositório público independente.
+- Código-fonte autoral disponibilizado sob a licença MIT.
+- Preservação do histórico original de desenvolvimento.
+- Exclusão dos arquivos musicais da distribuição pública.
+- Configuração do deploy no GitHub Pages.
+- Homologação em ambiente de produção.
+- Homologação em dispositivo móvel real — Samsung Galaxy A55.
+- 10/10 critérios de homologação mobile aprovados.
+- Disponibilização pública da aplicação.
+
+### Acesso oficial
+
+- [Jogar Destiny Life](https://darcsonsouzza-boop.github.io/destiny-life/)
+- [Repositório GitHub](https://github.com/darcsonsouzza-boop/destiny-life)
+
 ### Limitações conhecidas
 
 - Firefox e Safari ainda não foram homologados.
-- As medições de desempenho foram realizadas em ambiente local.
-- A responsividade foi avaliada por meio da simulação de dispositivos no navegador.
-
+- A versão pública não inclui os arquivos de trilhas musicais
+  devido às condições de distribuição dos recursos de terceiros.
+- As medições de desempenho anteriores foram realizadas
+  em ambiente local.
+- A responsividade foi avaliada por simulação de diferentes
+  dispositivos e em um Samsung Galaxy A55 físico.
 ---
 
 ## Política de versionamento

@@ -2,7 +2,13 @@
 #  Destiny Life
 
 *Creating Your Destiny*
+## 🎮 Jogue agora
 
+Destiny Life está disponível gratuitamente na web.
+
+[**Jogar Destiny Life**](https://darcsonsouzza-boop.github.io/destiny-life/)
+
+Não requer instalação.
 ![Destiny Life — Roda do Destino](docs/screenshots/04-roda-do-destino.webp)
 
 
@@ -303,6 +309,14 @@ Os resultados foram obtidos em ambiente local através do DevTools e podem varia
 
 A responsividade foi avaliada por meio da simulação de dispositivos no navegador.
 
+### Homologação em dispositivo real
+
+- Samsung Galaxy A55.
+- Ambiente de produção — GitHub Pages.
+- Duas partidas consecutivas aprovadas.
+- 10/10 critérios de homologação mobile aprovados.
+- Nenhuma falha funcional identificada.
+
 Firefox e Safari ainda não foram homologados.
 
 ---
@@ -353,7 +367,7 @@ Firefox e Safari ainda não foram homologados.
 - [x] Code Review.
 - [x] Otimização audiovisual.
 - [X] Homologação definitiva.
-- [ ] Regularização do licenciamento e auditoria do histórico Git.
+- [X] Regularização do licenciamento e auditoria do histórico Git.
 - [ ] Publicação da release oficial.
 
 

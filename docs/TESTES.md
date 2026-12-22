@@ -300,6 +300,45 @@ a responsividade e o comportamento funcional do jogo.
 | Espaço economizado | 14,88 MiB |
 | Redução aproximada | 77,50% |
 
+## Homologação em ambiente de produção
+
+- **Data:** 21/12/2026
+- **Versão:** 1.0.0
+- **Hospedagem:** GitHub Pages
+- **Navegadores desktop:** Google Chrome e Microsoft Edge
+- **Dispositivo móvel real:** Samsung Galaxy A55
+- **Partidas consecutivas:** Aprovadas
+
+### Resultados da homologação mobile
+
+| Critério | Resultado |
+|---|---|
+| Splash Screen | Aprovado |
+| Formulário e validações | Aprovado |
+| Tela de preparação | Aprovado |
+| Centralização da Roda do Destino | Aprovado |
+| Oito rodadas de eliminação | Aprovado |
+| Sincronização dos efeitos sonoros | Aprovado |
+| Narrativa final | Aprovado |
+| Botão Jogar Novamente | Aprovado |
+| Partidas consecutivas | Aprovado |
+| Ausência de rolagem vertical desnecessária | Aprovado |
+| **Total** | **10/10** |
+
+### Ocorrências em produção
+
+- Identificada interferência da extensão Live Server Web
+  no Google Chrome, ocasionando erro de conexão WebSocket.
+- Ocorrência resolvida mediante desativação da extensão.
+- Nenhuma alteração no código-fonte foi necessária.
+
+### Parecer final
+
+Aplicação aprovada nos critérios avaliados em ambiente
+de produção, incluindo execução em dispositivo móvel real.
+
+**Taxa de aprovação mobile: 100%.**
+
 ### Conclusão
 
 A substituição do recurso visual foi homologada com
