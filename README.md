@@ -368,7 +368,6 @@ Firefox e Safari ainda não foram homologados.
 - [x] Otimização audiovisual.
 - [X] Homologação definitiva.
 - [X] Regularização do licenciamento e auditoria do histórico Git.
-- [ ] Publicação da release oficial.
 
 
 ### Perspectivas futuras
